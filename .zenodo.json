@@ -1,0 +1,28 @@
+{
+  "title": "SipHash Boolean Circuits: SipHash-2-4 (11,945 Gates, 1,953 ANDs, AD=90), SipHash-1-3, SipHash-2-4-128 & SipRound",
+  "upload_type": "software",
+  "description": "Eighteen verified zero-NOT {AND, XOR, XNOR} straight-line Boolean circuits for the SipHash keyed PRF/MAC family (SipHash-2-4 Msg64 and Msg128, SipHash-1-3 Msg64, SipHash-2-4-128 Msg64, and pure-{AND,XOR} SipRound State256). Highlights: SipHash-2-4 Msg64 11,945 gates (1,953 ANDs via exact final-round v0+=v3 cancellation and half-word symmetry) down to AD=90 (compact 30,173g/16,349A and min-GD 37,929g/GD=179, 5.625 AD/half-round via arrival-time interval-DP); SipHash-2-4 Msg128 15,097g (2,457A) -> AD=112; SipHash-1-3 Msg64 7,409g (1,197A) -> AD=57; SipHash-2-4-128 Msg64 18,063g (2,961A) -> AD=135; pure-{AND,XOR} SipRound 1,512g (252A) -> GD=25/AD=12. All 18 circuits have 0 NOT gates, 0 constant-1 wires, and 0 dead gates, verified over 256 bitsliced vectors with official KATs and negative mutation controls. No claim of proven global gate-count or depth optimality is made.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "SipHash",
+    "SipHash-2-4",
+    "SipHash-1-3",
+    "SipHash-2-4-128",
+    "SipRound",
+    "PRF",
+    "MAC",
+    "ARX",
+    "Boolean circuits",
+    "AND-depth",
+    "multiplicative complexity",
+    "MPC",
+    "parallel-prefix adder"
+  ],
+  "version": "1.0.0"
+}
